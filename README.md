@@ -2,10 +2,6 @@
 
 A responsive React weather dashboard for searching cities, viewing current conditions, and checking a five-day forecast.
 
-<p align="center">
-  <img src="./public/assets/rain.jpg" alt="Rain-covered window used as the weather app background" width="100%">
-</p>
-
 ## Features
 
 - Search for weather by city name
